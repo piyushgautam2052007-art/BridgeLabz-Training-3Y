@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Q9 - Multi jQuery Widgets</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        var jq1 = jQuery.noConflict(true);
+    </script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        var jq2 = jQuery.noConflict(true);
+    </script>
+    <style>
+        .widget { padding: 20px; border: 1px solid gray; margin: 10px; }
+        .active { background: lightblue; }
+        #modal { display: none; padding: 20px; background: lightyellow; }
+    </style>
+</head>
+<body>
+    <header><h1>Dashboard Widgets</h1></header>
+    <main>
+        <section id="carousel" class="widget">
+            <h2>Carousel</h2>
+            <p id="slide">Slide 1</p>
+        </section>
+
+        <section id="widget1" class="widget" title="First widget tooltip">Widget 1</section>
+        <section id="widget2" class="widget" title="Second widget tooltip">Widget 2</section>
+        <section id="widget3" class="widget" title="Third widget tooltip">Widget 3</section>
+
+        <button id="notify">Show Notification</button>
+        <div id="modal">This is a notification modal! <button id="close">Close</button></div>
+    </main>
+    <script src="q9.js"></script>
+</body>
+</html>

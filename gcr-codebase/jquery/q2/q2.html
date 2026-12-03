@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Q2 - Product Highlight</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .product { padding: 15px; margin: 10px; border: 1px solid gray; width: 250px; }
+        .highlight { background-color: yellow; }
+        .selected { color: red; font-weight: bold; }
+        [data-discount="true"] { border: 3px solid green; }
+    </style>
+</head>
+<body>
+    <header><h1>Product Store</h1></header>
+    <main>
+        <section id="products">
+            <article class="product" data-stock="yes" data-discount="true">
+                <h3>Mobile</h3><p>Price: 15000</p><p class="details">Latest smartphone</p>
+                <button class="favorite">Favorite</button>
+            </article>
+            <article class="product" data-stock="no">
+                <h3>Laptop</h3><p>Price: 55000</p><p class="details">Powerful laptop</p>
+                <button class="favorite">Favorite</button>
+            </article>
+            <article class="product" data-stock="yes" data-discount="true">
+                <h3>Headphones</h3><p>Price: 2000</p><p class="details">Wireless headphones</p>
+                <button class="favorite">Favorite</button>
+            </article>
+            <article class="product" data-stock="yes">
+                <h3>Keyboard</h3><p>Price: 1200</p><p class="details">Mechanical keyboard</p>
+                <button class="favorite">Favorite</button>
+            </article>
+            <article class="product" data-stock="yes">
+                <h3>Mouse</h3><p>Price: 500</p><p class="details">Wireless mouse</p>
+                <button class="favorite">Favorite</button>
+            </article>
+        </section>
+    </main>
+    <script src="q2.js"></script>
+</body>
+</html>
